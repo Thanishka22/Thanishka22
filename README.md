@@ -1,62 +1,28 @@
-# Hi, I'm Thanishka Pamireddy 👋
-
 **MS in Data Science @ University of Maryland, College Park**  
 Data Science & Engineering Intern @ AARP | Former Tech Analyst @ Bank of America  
 🌐 **[Portfolio](https://thanishka22.github.io)**
 
 ---
-
-**🚀 Featured Projects**
-
-**🧪 OlistXP — End-to-End A/B Experimentation Platform**  
-🔗 [GitHub](https://github.com/thanishka22/olist-xp) &nbsp;|&nbsp; 📊 [Live Dashboard](https://public.tableau.com/app/profile/tan.p5354/viz/OlistXP_AB_Test_Dashboard/Dashboard2#1)
+**🧪 OlistXP — End-to-End A/B Experimentation Platform**  🔗 [GitHub](https://github.com/thanishka22/olist-xp) &nbsp;|&nbsp; 📊 [Live Dashboard](https://public.tableau.com/app/profile/tan.p5354/viz/OlistXP_AB_Test_Dashboard/Dashboard2#1)
 
 Built a production-grade A/B testing platform simulating how companies like Amazon and Netflix run product experiments — using the real Olist Brazilian E-Commerce dataset (100K+ orders).  
 **Tech Stack:** Databricks · PySpark · Delta Lake · Python · scipy · Tableau Public
 
 ---
-
-**🧬 PrognosAI — Healthcare AI Product**  
-👉 [Live Demo](https://prognosai-cervical-risk.streamlit.app)
+**🧬 PrognosAI — Healthcare AI Product**  - 👉 [Live Demo](https://prognosai-cervical-risk.streamlit.app)
 
 Developed a machine learning model to predict cervical cancer risk from demographic, lifestyle, and medical history data. Compared XGBoost, Random Forest, Logistic Regression, and SVM — achieving 0.912 ROC-AUC. Built and deployed a live interactive app for clinical risk screening using Python and Streamlit.
 
 ---
-
-**📦 Retail Demand Forecasting & Inventory Optimizer**  
-🔗 [Live Demo](https://huggingface.co/spaces/swathi221103/demand_forecasting_inventory_optimization)
+**📦 Retail Demand Forecasting & Inventory Optimizer**  - 🔗 [Live Demo](https://huggingface.co/spaces/swathi221103/demand_forecasting_inventory_optimization)
 
 Retailers lose millions every year to overstocking and stockouts — both caused by poor demand visibility. Built an end-to-end demand forecasting system that predicts daily product demand across 6 stores and 40 SKUs, and converts those forecasts into real-time inventory policies through an interactive dashboard.  
 **Tech Stack:** Python · XGBoost · Streamlit · Plotly · Pandas · Docker · Hugging Face Spaces
 
 ---
-
-**🤖 Combating Deepfake Photos & Videos using GANs**
+**🤖 Combating Deepfake Photos & Videos using GANs** - Research work
 
 - Developed an application using **Generative Adversarial Networks (GANs)** to detect and mitigate deepfake content
 - Targeted misinformation and digital deception through advanced computer vision techniques
-
 ---
-
-**🔬 Research Experience**
-
-**SRM Institute of Science & Technology** *Dec 2023 – May 2024*
-
-- **Deep Learning Development:** Built and trained **CNNs, Vision Transformers, and GANs** for image/video deepfake detection
-- **Optimization:** Improved performance via transfer learning and large-scale dataset experimentation
-- **Interdisciplinary:** Merged AI capabilities with UI/UX projects to improve real-world model operability
-
----
-
-**📫 Get in touch**
-
-<p align="left">
-<a href="https://www.linkedin.com/in/thanishka-pamireddy-b7ba04201/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-</a>
-<a href="mailto:pthanish@umd.edu">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-</p>
-
 - **📧 Email:** [pthanish@umd.edu](mailto:pthanish@umd.edu)
