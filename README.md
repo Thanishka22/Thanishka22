@@ -1,5 +1,5 @@
 **MS in Data Science @ University of Maryland, College Park**  
-Data Science & Engineering Intern @ AARP | Former Tech Analyst @ Bank of America  
+Data Science & Engineering Intern @ AARP | Former Data Engineer @ Bank of America  
 🌐 **[Portfolio](https://thanishka22.github.io)**
 
 ---
