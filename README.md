@@ -64,13 +64,6 @@ Retailers lose millions every year to overstocking and stockouts — both caused
 
 ---
 
-### 📊 Sports Data Visualization & Analytics
-
-- Built an end-to-end analytics pipeline using **Python (Web Scraping)**, **SQL**, and **Power BI**
-- Designed dashboards focused on player performance and fan engagement to drive data-driven sports management
-
----
-
 ### 🔬 Research Experience
 
 **SRM Institute of Science & Technology** *Dec 2023 – May 2024*
@@ -78,19 +71,6 @@ Retailers lose millions every year to overstocking and stockouts — both caused
 - **Deep Learning Development:** Built and trained **CNNs, Vision Transformers, and GANs** for image/video deepfake detection
 - **Optimization:** Improved performance via transfer learning and large-scale dataset experimentation
 - **Interdisciplinary:** Merged AI capabilities with UI/UX projects to improve real-world model operability
-
----
-
-### 🛠️ Technical Toolbox
-
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/sql-CC2927?style=flat&logo=postgresql&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black) ![MATLAB](https://img.shields.io/badge/MATLAB-%23ED1967.svg?style=flat&logo=mathworks&logoColor=white) |
-| **Big Data & Cloud** | ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white) ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apache-spark&logoColor=white) ![Delta Lake](https://img.shields.io/badge/Delta_Lake-0078D4?style=flat&logo=databricks&logoColor=white) ![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat&logo=apache-hadoop&logoColor=black) |
-| **Databases** | ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) ![Informatica](https://img.shields.io/badge/Informatica-FF4B33?style=flat&logo=informatica&logoColor=white) ![Unix](https://img.shields.io/badge/UNIX-000000?style=flat&logo=unix&logoColor=white) |
-| **Data Science & AI** | ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![Deepfakes](https://img.shields.io/badge/GenAI-GANs-blueviolet) |
-| **Analytics & BI** | ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=microsoftpowerbi&logoColor=black) ![Metrics](https://img.shields.io/badge/Product-Analytics-green) |
-| **Experimentation** | ![A/B Testing](https://img.shields.io/badge/A%2FB_Testing-Statistical-blue) ![CUPED](https://img.shields.io/badge/CUPED-Variance_Reduction-green) ![SRM](https://img.shields.io/badge/SRM-Detection-orange) |
 
 ---
 
