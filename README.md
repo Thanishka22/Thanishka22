@@ -9,7 +9,7 @@ Data Science & Engineering Intern @ AARP | Former Data Engineer @ Bank of Americ
 
 **📦 Retail Demand Forecasting & Inventory Optimizer**  - 🔗 [Live Demo](https://huggingface.co/spaces/swathi221103/demand_forecasting_inventory_optimization)
 
-**🤖 Combating Deepfake Photos & Videos using GANs** - Research work 
-(https://www.igi-global.com/gateway/chapter/383972)
+**🤖 Combating Deepfake Photos & Videos using GANs - Research work 
+(https://www.igi-global.com/gateway/chapter/383972)**
 ---
 - **📧 Email:** [pthanish@umd.edu](mailto:pthanish@umd.edu)
